@@ -25,7 +25,7 @@ ENV/
 .DS_Store
 
 # Alembic
-# alembic/versions/ — не игнорируем, миграции нужны в репо
+# alembic/versions/
 
 # Logs
 *.log
